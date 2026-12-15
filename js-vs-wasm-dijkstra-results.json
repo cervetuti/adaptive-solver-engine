@@ -1,0 +1,3440 @@
+{
+  "schema": "dijkstra-js-wasm-e2e-v1",
+  "timestamp": "2026-12-01T13:01:01.257Z",
+  "platform": "linux",
+  "arch": "x64",
+  "node": "v22.16.0",
+  "seed": 20261201,
+  "warmups": 10,
+  "samples": 30,
+  "timing": "end-to-end adapter+copy+verification",
+  "memoryNote": "Process memory deltas; not isolated algorithm allocations",
+  "scenarios": [
+    {
+      "name": "12 nodes",
+      "nodes": 12,
+      "edges": 48,
+      "measurementCount": 30,
+      "warmups": 10,
+      "seed": 20261201,
+      "js": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 0.03272450000000049,
+          "p95Ms": 0.1472274000000015,
+          "p99Ms": 0.38211758000000096,
+          "meanMs": 0.06554299999999978
+        },
+        "raw": [
+          {
+            "elapsedMs": 0.11890900000000215,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 18200,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.08480699999999786,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16552,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.08839299999999639,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16552,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.11332099999999912,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16552,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.17039700000000124,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 32088,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.09958000000000311,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 20424,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.03771700000000067,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16728,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.03221899999999778,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.11345099999999775,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.0634860000000046,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.0332300000000032,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.029955000000001064,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.46859500000000054,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": -696248,
+              "external": 96,
+              "arrayBuffers": -2616
+            }
+          },
+          {
+            "elapsedMs": 0.03401099999999957,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": -2616,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.025577999999995882,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.057928000000003976,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.029103999999996688,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.024887999999997135,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.024586999999996806,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.02483800000000258,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.02411599999999936,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.024447000000002106,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.02410600000000329,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.024035999999995283,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.024105999999996186,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.05948899999999924,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.02728100000000211,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.025027000000001465,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.024346999999998786,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          },
+          {
+            "elapsedMs": 0.034340999999997734,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 16568,
+              "external": 96,
+              "arrayBuffers": 96
+            }
+          }
+        ]
+      },
+      "wasm": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 0.019204000000001997,
+          "p95Ms": 0.08120324999999862,
+          "p99Ms": 0.23517871000000287,
+          "meanMs": 0.03688620000000024
+        },
+        "raw": [
+          {
+            "elapsedMs": 0.051206999999998004,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 10048,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.040752000000004784,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.0493240000000057,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.04357500000000414,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.04795299999999969,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.0416619999999952,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.024667000000000883,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.018388000000001625,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.025537999999997396,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.01963999999999544,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.022203000000004636,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.01739599999999797,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.025158000000004677,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.08856300000000061,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.017166000000003123,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.015583999999996934,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.01723599999999692,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.014561999999997965,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.014932999999999197,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.01451099999999883,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.014601999999996451,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.014201999999997383,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.014571999999994034,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.014112000000004343,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.07220799999999628,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.01906900000000178,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.017937000000003422,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9928,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.015463000000004001,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9992,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.29506400000000355,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 10648,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.019339000000002216,
+            "objectiveValue": 35,
+            "memoryDeltaBytes": {
+              "heapUsed": 9304,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          }
+        ]
+      },
+      "medianSpeedupJsOverWasm": 1.704046032076499
+    },
+    {
+      "name": "64 nodes",
+      "nodes": 64,
+      "edges": 256,
+      "measurementCount": 30,
+      "warmups": 10,
+      "seed": 20268532,
+      "js": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 0.08874850000000123,
+          "p95Ms": 0.1351372000000012,
+          "p99Ms": 0.2210566900000005,
+          "meanMs": 0.08696206666666674
+        },
+        "raw": [
+          {
+            "elapsedMs": 0.11489300000000213,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 45144,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.11588400000000121,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.09772700000000611,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.05838800000000077,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.0552330000000012,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.05545399999999745,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.06612900000000366,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 43184,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.05472199999999816,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42056,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.09724700000000297,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.05481200000000541,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.05477199999999982,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.0785979999999995,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.2556939999999983,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": -928000,
+              "external": 1024,
+              "arrayBuffers": -16384
+            }
+          },
+          {
+            "elapsedMs": 0.05670499999999379,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": -16384,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.08947400000000272,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.05549400000000304,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.0522980000000004,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42096,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.11151799999999668,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.05667499999999848,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.051156999999996344,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.05117699999999559,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42048,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.10416699999999679,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 42064,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.13377099999999587,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 45472,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.09376100000000065,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 41184,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.08802299999999974,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 41184,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.09218800000000016,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 41312,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.08969499999999897,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 41184,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.09503300000000081,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 41184,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.09191799999999972,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 41184,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          },
+          {
+            "elapsedMs": 0.13625500000000557,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 41184,
+              "external": 1024,
+              "arrayBuffers": 1024
+            }
+          }
+        ]
+      },
+      "wasm": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 0.031001499999998572,
+          "p95Ms": 0.08188714999999994,
+          "p99Ms": 0.09682713999999991,
+          "meanMs": 0.04235940000000014
+        },
+        "raw": [
+          {
+            "elapsedMs": 0.06625999999999976,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 10528,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.09770699999999977,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 10528,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.036816000000001736,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.03012499999999818,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7584,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.029544000000001347,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.027542000000003952,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.02961400000000225,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.027670999999998003,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.03187799999999896,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.028953999999998814,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.02827299999999866,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.027501000000000886,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.03889800000000321,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.029644999999995036,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.05642500000000439,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.029164000000001522,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.02792199999999667,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.027870999999997537,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.032568999999995185,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.028052999999999884,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.027510999999996955,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.026839999999999975,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.06304500000000246,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.05495300000000469,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.05616399999999544,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.052638999999999214,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.09467300000000023,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.05291000000000423,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.05795700000000181,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.05165800000000331,
+            "objectiveValue": 27,
+            "memoryDeltaBytes": {
+              "heapUsed": 7432,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          }
+        ]
+      },
+      "medianSpeedupJsOverWasm": 2.8627163201782273
+    },
+    {
+      "name": "512 nodes",
+      "nodes": 512,
+      "edges": 2048,
+      "measurementCount": 30,
+      "warmups": 10,
+      "seed": 20275863,
+      "js": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 0.2625355000000056,
+          "p95Ms": 0.6144924000000009,
+          "p99Ms": 0.6891455000000033,
+          "meanMs": 0.32836976666666734
+        },
+        "raw": [
+          {
+            "elapsedMs": 0.6041699999999963,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 316760,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.5278040000000033,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 316736,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.6229380000000049,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": -1733232,
+              "external": -43520,
+              "arrayBuffers": -43520
+            }
+          },
+          {
+            "elapsedMs": 0.39839000000000624,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 316760,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.3949839999999938,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 316768,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.7161880000000025,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 317176,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.27926000000000784,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291592,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.27487399999999695,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291592,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.4823870000000028,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": -1711072,
+              "external": -43520,
+              "arrayBuffers": -43520
+            }
+          },
+          {
+            "elapsedMs": 0.25398299999999097,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291600,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.2064410000000123,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291576,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.3051990000000018,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291560,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.25780800000001136,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291576,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.22199399999999514,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291560,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.5127219999999966,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": -1600568,
+              "external": -43520,
+              "arrayBuffers": -43520
+            }
+          },
+          {
+            "elapsedMs": 0.21425299999999936,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291576,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.32055300000000386,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291584,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.2672629999999998,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291560,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.20509900000000414,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291608,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.20677200000000084,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291584,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.40128400000000397,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": -1608312,
+              "external": -43520,
+              "arrayBuffers": -43520
+            }
+          },
+          {
+            "elapsedMs": 0.2143029999999868,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291592,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.24683199999999772,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291584,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.21332099999999343,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291656,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.22104299999999455,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291584,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.21245900000000972,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291560,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.43304200000000037,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": -1616288,
+              "external": -43520,
+              "arrayBuffers": -43520
+            }
+          },
+          {
+            "elapsedMs": 0.2140720000000016,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291600,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.20309600000000216,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291576,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          },
+          {
+            "elapsedMs": 0.21855899999999906,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 291656,
+              "external": 8704,
+              "arrayBuffers": 8704
+            }
+          }
+        ]
+      },
+      "wasm": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 0.2336014999999989,
+          "p95Ms": 0.3651387500000019,
+          "p99Ms": 0.41393555000000065,
+          "meanMs": 0.2558175000000001
+        },
+        "raw": [
+          {
+            "elapsedMs": 0.24169400000000252,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.30621099999999757,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.24097299999999677,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.22965600000000563,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.3782900000000069,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.2447689999999909,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.28663099999999986,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.2520799999999923,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.23395200000000216,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.2207429999999988,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.22639100000000667,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.21390200000000448,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.22167399999999304,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.31712699999999927,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.23361099999999624,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.21832799999999963,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.34906499999999596,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 20912,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.42849499999999807,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.22630100000000652,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.2169370000000015,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.29583499999999674,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.22135400000000516,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.219561000000013,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.21842900000000043,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.21258000000000266,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.2704169999999948,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.23359200000000158,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.2774769999999904,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.2147730000000081,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.22367699999999502,
+            "objectiveValue": 65,
+            "memoryDeltaBytes": {
+              "heapUsed": 19488,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          }
+        ]
+      },
+      "medianSpeedupJsOverWasm": 1.1238605060327387
+    },
+    {
+      "name": "1024 nodes",
+      "nodes": 1024,
+      "edges": 4096,
+      "measurementCount": 30,
+      "warmups": 10,
+      "seed": 20283194,
+      "js": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 0.6504744999999943,
+          "p95Ms": 1.0077065999999986,
+          "p99Ms": 1.407608070000003,
+          "meanMs": 0.6886154333333337
+        },
+        "raw": [
+          {
+            "elapsedMs": 0.5952359999999999,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593744,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.8100199999999944,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": -1376560,
+              "external": -34816,
+              "arrayBuffers": -34816
+            }
+          },
+          {
+            "elapsedMs": 0.4606940000000037,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593776,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.5886870000000073,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593760,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.7051420000000093,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": -1242392,
+              "external": -34816,
+              "arrayBuffers": -34816
+            }
+          },
+          {
+            "elapsedMs": 0.5088460000000055,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593744,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.46075400000000855,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593760,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.6428579999999897,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": -1363928,
+              "external": -34816,
+              "arrayBuffers": -34816
+            }
+          },
+          {
+            "elapsedMs": 0.5012740000000093,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593832,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.5024469999999894,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593728,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 1.5536280000000033,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": -1282560,
+              "external": -34816,
+              "arrayBuffers": -34816
+            }
+          },
+          {
+            "elapsedMs": 0.9139259999999894,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593776,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.8292490000000043,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593744,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.6642800000000051,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593760,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.6785810000000083,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593760,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.9558789999999959,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593824,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 1.0501110000000011,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": -3204128,
+              "external": -87040,
+              "arrayBuffers": -87040
+            }
+          },
+          {
+            "elapsedMs": 0.5966179999999923,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593744,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.5030070000000109,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593824,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.6580909999999989,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593824,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.6987510000000015,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593752,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.6848209999999995,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593760,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.8513420000000025,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": -3240272,
+              "external": -87040,
+              "arrayBuffers": -87040
+            }
+          },
+          {
+            "elapsedMs": 0.6275449999999978,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593808,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.5766179999999963,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593816,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.5100679999999898,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593736,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.48169599999999946,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593776,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.6957879999999932,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593712,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          },
+          {
+            "elapsedMs": 0.812894,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": -3202320,
+              "external": -87040,
+              "arrayBuffers": -87040
+            }
+          },
+          {
+            "elapsedMs": 0.5396120000000053,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 593824,
+              "external": 17408,
+              "arrayBuffers": 17408
+            }
+          }
+        ]
+      },
+      "wasm": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 0.37296100000000365,
+          "p95Ms": 0.543344849999999,
+          "p99Ms": 0.7201123399999964,
+          "meanMs": 0.39679156666666654
+        },
+        "raw": [
+          {
+            "elapsedMs": 0.5372580000000085,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.37978200000000584,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.4604130000000026,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.329346000000001,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.39908099999999536,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.32744300000000237,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.3392900000000054,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.33583600000000047,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.3909790000000015,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.33135899999999197,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36328,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.36227599999999427,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.32908600000000376,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.408654999999996,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.3277429999999981,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.433833000000007,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.37891000000000474,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.37005700000000274,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.3465010000000035,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.43903099999999995,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.37586500000000456,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.38415799999999933,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.3653899999999908,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.35021700000000067,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.5483249999999913,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.7902789999999982,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.32685299999999984,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.35081800000000385,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.3633869999999888,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.40807399999999916,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 0.41350199999999404,
+            "objectiveValue": 90,
+            "memoryDeltaBytes": {
+              "heapUsed": 36296,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          }
+        ]
+      },
+      "medianSpeedupJsOverWasm": 1.7440818208874063
+    },
+    {
+      "name": "4096 nodes",
+      "nodes": 4096,
+      "edges": 16384,
+      "measurementCount": 30,
+      "warmups": 10,
+      "seed": 20290525,
+      "js": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 2.1935624999999987,
+          "p95Ms": 6.267936200000001,
+          "p99Ms": 7.498328270000001,
+          "meanMs": 2.683076966666665
+        },
+        "raw": [
+          {
+            "elapsedMs": 2.161293999999998,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132680,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.2258309999999994,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132664,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.2482650000000035,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": -4432064,
+              "external": 69632,
+              "arrayBuffers": -139264
+            }
+          },
+          {
+            "elapsedMs": 2.2864420000000223,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132776,
+              "external": -139264,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 1.8898149999999987,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132744,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.702389000000011,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": -4594920,
+              "external": -139264,
+              "arrayBuffers": -139264
+            }
+          },
+          {
+            "elapsedMs": 1.8515370000000075,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132648,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 1.8298149999999964,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132704,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.552964000000003,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": -4458360,
+              "external": 69632,
+              "arrayBuffers": -139264
+            }
+          },
+          {
+            "elapsedMs": 1.715802999999994,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2135984,
+              "external": -139264,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 1.7938910000000021,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132600,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 4.929641000000004,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": -4608528,
+              "external": -139264,
+              "arrayBuffers": -139264
+            }
+          },
+          {
+            "elapsedMs": 1.9860199999999963,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132704,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.0424750000000245,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132776,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 3.9343729999999937,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2133016,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 7.553641999999996,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2148440,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 7.362905000000012,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132560,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 3.4029729999999745,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2136000,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 3.218804999999975,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": -13306928,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          },
+          {
+            "elapsedMs": 1.869233999999949,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132560,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 1.704556000000025,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2136416,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.057256999999993,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132736,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.505741999999998,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132600,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.5657130000000166,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2134912,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.4772889999999848,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132560,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 2.516569000000004,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": -13484152,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          },
+          {
+            "elapsedMs": 1.7044260000000122,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2132560,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 1.795281999999986,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2136576,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 1.7290329999999585,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2156984,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          },
+          {
+            "elapsedMs": 1.8783280000000104,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 2151360,
+              "external": 69632,
+              "arrayBuffers": 69632
+            }
+          }
+        ]
+      },
+      "wasm": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 1.2631714999999986,
+          "p95Ms": 1.7228331000000037,
+          "p99Ms": 1.8546309300000055,
+          "meanMs": 1.320361733333333
+        },
+        "raw": [
+          {
+            "elapsedMs": 1.3027319999999918,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.2821409999999958,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.2845239999999762,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.2060649999999953,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78632,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.3505229999999813,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.2146490000000085,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.3085800000000063,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.1351290000000063,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.4165319999999895,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.2028410000000065,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78632,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.6668200000000013,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78632,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.2498410000000035,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.6666590000000099,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.2765019999999936,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.889745000000005,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.7686620000000062,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.194028000000003,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.6630539999999883,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.2303319999999758,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.1693809999999871,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78632,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.295991000000015,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.142358999999999,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.3777840000000197,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.1754189999999767,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.1832410000000095,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.1601670000000013,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.1661849999999845,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.152214000000015,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.3262070000000108,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.152545000000032,
+            "objectiveValue": 96,
+            "memoryDeltaBytes": {
+              "heapUsed": 78624,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          }
+        ]
+      },
+      "medianSpeedupJsOverWasm": 1.7365516083920522
+    },
+    {
+      "name": "8192 nodes",
+      "nodes": 8192,
+      "edges": 32768,
+      "measurementCount": 30,
+      "warmups": 10,
+      "seed": 20297856,
+      "js": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 3.1338379999999972,
+          "p95Ms": 3.7487952500000143,
+          "p99Ms": 4.006598310000011,
+          "meanMs": 3.2237987999999973
+        },
+        "raw": [
+          {
+            "elapsedMs": 2.8908420000000206,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 4044968,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.6702250000000163,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": -12284704,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          },
+          {
+            "elapsedMs": 2.9411079999999856,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3937280,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.0538980000000038,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3937440,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.0043430000000058,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 4032816,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.560750999999982,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": -12288432,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          },
+          {
+            "elapsedMs": 2.9237620000000106,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3942520,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 2.9990549999999985,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3938464,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.0753389999999854,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 4033792,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.8130800000000136,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": -12290360,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          },
+          {
+            "elapsedMs": 3.174459000000013,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3942520,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.123972999999978,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3938464,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.313017000000002,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 4033792,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 4.08564100000001,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": -12290360,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          },
+          {
+            "elapsedMs": 3.066957000000002,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3942520,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 2.893695999999977,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3938464,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.1718649999999684,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 4033792,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.6076810000000137,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": -12290360,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          },
+          {
+            "elapsedMs": 2.946094999999957,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3941800,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.2829319999999598,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3938464,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.1437030000000163,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 4033792,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.567609999999945,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": -12287944,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          },
+          {
+            "elapsedMs": 3.004092000000014,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3940104,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.0422290000000203,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3938464,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 2.8944270000000643,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 4033792,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.5908159999999043,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": -12296400,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          },
+          {
+            "elapsedMs": 3.155300000000011,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3937336,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.0656849999999167,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 3937464,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.15768300000002,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 4046728,
+              "external": 139264,
+              "arrayBuffers": 139264
+            }
+          },
+          {
+            "elapsedMs": 3.4937000000001035,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": -12290360,
+              "external": -417792,
+              "arrayBuffers": -417792
+            }
+          }
+        ]
+      },
+      "wasm": {
+        "summary": {
+          "samples": 30,
+          "medianMs": 1.8819629999999847,
+          "p95Ms": 2.1125584499999857,
+          "p99Ms": 2.3834379199999596,
+          "meanMs": 1.920547666666666
+        },
+        "raw": [
+          {
+            "elapsedMs": 2.4819369999999594,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8068700000000035,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8755029999999806,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8036050000000046,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8469299999999862,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.911457999999982,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.823063999999988,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.836593999999991,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 2.0762260000000197,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 2.1422849999999585,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.9348530000000324,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.906279999999981,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 2.023395999999991,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.823666000000003,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 2.049105000000054,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.9129199999999855,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 2.037778000000003,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8167149999999879,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.9731909999999857,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.909604999999999,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8418330000000083,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8156830000000355,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 2.036096000000043,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8884229999999889,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.850276000000008,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8062290000000303,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.840551000000005,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88376,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8000899999999547,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.9183179999999993,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          },
+          {
+            "elapsedMs": 1.8269500000000107,
+            "objectiveValue": 82,
+            "memoryDeltaBytes": {
+              "heapUsed": 88368,
+              "external": 0,
+              "arrayBuffers": 0
+            }
+          }
+        ]
+      },
+      "medianSpeedupJsOverWasm": 1.66519639334037
+    }
+  ]
+}

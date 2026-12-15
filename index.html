@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaptive Solver Engine v3.0 - Enterprise</title>
+    <link rel="stylesheet" href="/styles/dashboard.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <div id="app">
+        <!-- Header Principal -->
+        <header class="app-header">
+            <div class="header-content">
+                <h1>🚀 Adaptive Solver Engine v3.0</h1>
+                <p class="subtitle">Motor de Solución Adaptativo Empresarial con IA</p>
+                <div class="badges">
+                    <span class="badge ai">🤖 AI-Powered</span>
+                    <span class="badge wasm">🔧 WebAssembly</span>
+                    <span class="badge enterprise">🏢 Enterprise Ready</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Contenido Principal -->
+        <main class="app-main">
+            <!-- Panel de Control -->
+            <section class="control-panel">
+                <h2>🎮 Panel de Control</h2>
+                <div class="demo-controls">
+                    <button id="run-demo" class="btn btn-primary">
+                        🧪 Ejecutar Demo Completo
+                    </button>
+                    <button id="stress-test" class="btn btn-secondary">
+                        🔥 Test de Estrés Avanzado
+                    </button>
+                    <button id="parallel-test" class="btn btn-warning">
+                        ⚡ Procesamiento Paralelo
+                    </button>
+                    <button id="export-all" class="btn btn-outline">
+                        📊 Exportar Reporte Enterprise
+                    </button>
+                </div>
+
+                <!-- Selector de Modo -->
+                <div class="mode-selector">
+                    <h3>🔧 Modo de Operación</h3>
+                    <div class="mode-buttons">
+                        <button id="mode-auto" class="mode-btn active" data-mode="auto">
+                            🤖 Auto (AI)
+                        </button>
+                        <button id="mode-wasm" class="mode-btn" data-mode="wasm">
+                            🚀 WASM Forzado
+                        </button>
+                        <button id="mode-js" class="mode-btn" data-mode="js">
+                            ⚡ JavaScript
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Output y Resultados -->
+            <section class="output-section">
+                <h2>📈 Resultados en Tiempo Real</h2>
+                <div id="solver-output" class="output-container">
+                    <div class="output-placeholder">
+                        <div class="welcome-message">
+                            <h3>¡Sistema Inicializado! 🎉</h3>
+                            <p>El <strong>Adaptive Solver Engine v3.0</strong> está listo para operar.</p>
+                            <div class="features-list">
+                                <div class="feature">
+                                    <span class="feature-icon">🤖</span>
+                                    <span><strong>AI Predictive Switching</strong> - Selección inteligente de motores</span>
+                                </div>
+                                <div class="feature">
+                                    <span class="feature-icon">⚡</span>
+                                    <span><strong>WebAssembly Multi-thread</strong> - Procesamiento paralelo</span>
+                                </div>
+                                <div class="feature">
+                                    <span class="feature-icon">🌐</span>
+                                    <span><strong>Dashboard Remoto</strong> - Monitoreo en tiempo real</span>
+                                </div>
+                                <div class="feature">
+                                    <span class="feature-icon">🔒</span>
+                                    <span><strong>Enterprise Security</strong> - Listo para producción</span>
+                                </div>
+                            </div>
+                            <p class="instruction">Usa los controles superiores para comenzar a probar el sistema.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Información del Sistema -->
+            <section class="system-info">
+                <h2>🖥️ Información del Sistema</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Navegador</h4>
+                        <div id="browser-info">Detectando...</div>
+                    </div>
+                    <div class="info-card">
+                        <h4>WebAssembly</h4>
+                        <div id="wasm-info">Verificando...</div>
+                    </div>
+                    <div class="info-card">
+                        <h4>Hardware</h4>
+                        <div id="hardware-info">Analizando...</div>
+                    </div>
+                    <div class="info-card">
+                        <h4>Conectividad</h4>
+                        <div id="connectivity-info">Probando...</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-content">
+                <p>
+                    <strong>Adaptive Solver Engine v3.0</strong> - 
+                    Motor Empresarial de Alto Rendimiento
+                </p>
+                <div class="footer-links">
+                    <span>📧 Soporte: soporte@adaptive-solver.com</span>
+                    <span>📚 Docs: docs.adaptive-solver.com</span>
+                    <span>🔗 GitHub: github.com/adaptive-solver</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Dashboard en Tiempo Real (se inyecta automáticamente) -->
+    <div id="solver-dashboard"></div>
+
+    <!-- HUD Overlay (se inyecta automáticamente) -->
+    <div id="solver-hud"></div>
+
+    <!-- Scripts -->
+    <!-- Configuración pública (sin secretos) generada por server.js -->
+    <script src="/config.js"></script>
+    <script type="module" src="/src/index.js"></script>
+
+    <!-- Socket.IO para dashboard remoto (opcional) -->
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+
+    <style>
+        /* Estilos adicionales para la página principal */
+        .app-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .header-content h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+
+        .badges {
+            display: flex;
+            gap: 0.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+        }
+
+        .badge.ai { background: rgba(16, 185, 129, 0.2); border: 1px solid #10b981; }
+        .badge.wasm { background: rgba(59, 130, 246, 0.2); border: 1px solid #3b82f6; }
+        .badge.enterprise { background: rgba(139, 92, 246, 0.2); border: 1px solid #8b5cf6; }
+
+        .app-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .control-panel {
+            background: #f8fafc;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            border: 1px solid #e2e8f0;
+        }
+
+        .demo-controls {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary { 
+            background: #3b82f6; 
+            color: white; 
+        }
+        .btn-secondary { 
+            background: #6b7280; 
+            color: white; 
+        }
+        .btn-warning { 
+            background: #f59e0b; 
+            color: white; 
+        }
+        .btn-outline { 
+            background: white; 
+            color: #374151; 
+            border: 2px solid #d1d5db; 
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .mode-selector {
+            text-align: center;
+        }
+
+        .mode-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .mode-btn {
+            padding: 1rem 2rem;
+            border: 2px solid #d1d5db;
+            background: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .mode-btn.active {
+            background: #3b82f6;
+            color: white;
+            border-color: #3b82f6;
+        }
+
+        .output-section {
+            margin-bottom: 2rem;
+        }
+
+        .output-container {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 2rem;
+            min-height: 300px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .welcome-message {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .features-list {
+            text-align: left;
+            margin: 2rem 0;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            margin: 0.5rem 0;
+            background: #f8fafc;
+            border-radius: 8px;
+        }
+
+        .feature-icon {
+            font-size: 1.5rem;
+        }
+
+        .instruction {
+            font-style: italic;
+            color: #6b7280;
+            margin-top: 2rem;
+        }
+
+        .system-info {
+            margin-bottom: 2rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .info-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .info-card h4 {
+            margin: 0 0 1rem 0;
+            color: #374151;
+            font-size: 1rem;
+        }
+
+        .app-footer {
+            background: #1f2937;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 768px) {
+            .app-main {
+                padding: 1rem;
+            }
+            
+            .demo-controls {
+                grid-template-columns: 1fr;
+            }
+            
+            .mode-buttons {
+                flex-direction: column;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</body>
+</html>
